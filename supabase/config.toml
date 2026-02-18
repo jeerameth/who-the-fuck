@@ -1,0 +1,8 @@
+project_id = "pnkdnpqfnqpnpixwacot"
+
+[api]
+enabled = true
+port = 54321
+
+[functions.process-contact]
+verify_jwt = true
